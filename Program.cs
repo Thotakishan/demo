@@ -1,3 +1,5 @@
+// [AgenticWebIDE] NewFeature: Add a .MD file with content Hello
+
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
