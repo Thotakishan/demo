@@ -1,3 +1,4 @@
+// [AgenticWebIDE] CodeChange: remove pages 
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
