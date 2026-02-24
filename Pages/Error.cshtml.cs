@@ -1,3 +1,4 @@
+// [AgenticWebIDE] NewFeature: Add more pages and more relevent content 
 using System.Diagnostics;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
