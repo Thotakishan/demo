@@ -1,3 +1,4 @@
+// [AgenticWebIDE] NewFeature: Add css for the landing page 
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
