@@ -1,3 +1,4 @@
+// [AgenticWebIDE] CodeChange: add css for landing page 
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
 
