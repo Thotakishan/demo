@@ -1,3 +1,4 @@
+// [AgenticWebIDE] NewFeature: Add header in login page with name Demo
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
