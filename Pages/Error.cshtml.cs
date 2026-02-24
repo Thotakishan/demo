@@ -1,3 +1,4 @@
+// [AgenticWebIDE] NewFeature: Add css for the landing page 
 using System.Diagnostics;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
