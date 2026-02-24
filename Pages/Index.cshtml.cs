@@ -1,3 +1,4 @@
+// [AgenticWebIDE] NewFeature: add .md files
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
 
