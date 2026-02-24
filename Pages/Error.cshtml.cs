@@ -1,3 +1,4 @@
+// [AgenticWebIDE] NewFeature: in home page add tittle "Hi demo"
 using System.Diagnostics;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;

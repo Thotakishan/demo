@@ -1,3 +1,4 @@
+// [AgenticWebIDE] NewFeature: in home page add tittle "Hi demo"
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
