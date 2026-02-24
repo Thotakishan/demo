@@ -1,3 +1,4 @@
+// [AgenticWebIDE] NewFeature: Add more pages and more relevent content 
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
