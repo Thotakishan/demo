@@ -1,3 +1,4 @@
+// [AgenticWebIDE] NewFeature: Add a new folder with name view and create another landing page which just shows Hello how are you in .net
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
