@@ -1,3 +1,4 @@
+// [AgenticWebIDE] CodeChange: remove pages 
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
 
