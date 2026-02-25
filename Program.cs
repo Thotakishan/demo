@@ -1,3 +1,4 @@
+// [AgenticWebIDE] NewFeature: Add .md empty file 
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
